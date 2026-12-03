@@ -11,3 +11,6 @@ dist/
 
 # Persoonlijke AoC-puzzle-input (niet delen)
 input/
+
+# Vibe Code Sessions
+vibe-sessions.md
